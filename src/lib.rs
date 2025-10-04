@@ -12,7 +12,8 @@ use serde::{Deserialize, Serialize};
 
 mod ops;
 
-/// A wrapper around a `f64` angle that is guaranteed to always be normalized.
+/// A wrapper around a `f64` angle in radians that is guaranteed to always be
+/// normalized between -π and +π .
 #[derive(Debug, Clone, Copy, PartialEq, PartialOrd)]
 #[cfg_attr(feature = "serde", derive(Serialize, Deserialize))]
 pub struct Angle {

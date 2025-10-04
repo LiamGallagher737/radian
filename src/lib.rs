@@ -136,7 +136,7 @@ impl Angle {
         Angle::new(self.value - other.value).abs()
     }
 
-    /// Check if this angle is in a clockwise driection from another one.
+    /// Check if this angle is in a clockwise direction from another one.
     ///
     /// ```
     /// # use radian::Angle;
@@ -149,7 +149,7 @@ impl Angle {
         self.difference(other).value < 0.0
     }
 
-    /// Check if this angle is in a counterclockwise driection from another one.
+    /// Check if this angle is in a counterclockwise direction from another one.
     ///
     /// ```
     /// # use radian::Angle;
